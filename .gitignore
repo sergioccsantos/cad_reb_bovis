@@ -1,0 +1,39 @@
+# Environment credentials
+.env
+.env.*
+!.env.example
+
+# Local databases and backups
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Local source workbooks may contain farm records
+*.xlsx
+*.xlsm
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# PHP / Composer
+/vendor/
+.phpunit.cache/
+
+# JavaScript dependencies
+/node_modules/
+
+# Logs, caches, and temporary files
+*.log
+.cache/
+tmp/
+temp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
