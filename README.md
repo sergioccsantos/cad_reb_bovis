@@ -49,6 +49,8 @@ $env:DB_PASSWORD = "sua-senha"
 
 Ao iniciar o servidor, as tabelas e as listas iniciais são criadas pelo esquema MySQL. O importador fornecido grava em SQLite; para migrar diretamente para MySQL, importe primeiro para SQLite e use uma ferramenta de migração compatível com o seu servidor.
 
+Para publicar na Alwaysdata, consulte [DEPLOY_ALWAYSDATA.md](DEPLOY_ALWAYSDATA.md).
+
 ## Módulos
 
 - Painel com indicadores de animais, gênero, lotes, idades e pastos.
